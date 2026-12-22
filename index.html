@@ -78,7 +78,7 @@ footer{margin-top:56px;font:13px/1.5 system-ui,-apple-system,"Segoe UI",sans-ser
 
 <article class="project">
   <h3>Counting photographs, not images: duplicate-aware skin disease classification</h3>
-  <p class="meta">With MD Mahi Sarkar and Farhana Rahman Elma &middot; manuscript in preparation &middot; <a href="https://github.com/farzanasupti/skin-disease-classification">code</a></p>
+  <p class="meta">With MD Mahi Sarkar, Farhana Rahman Elma, Aritra Islam Saswato and Ali Athar &middot; preprint, 2026 &middot; <a href="https://arxiv.org/abs/2612.33891">arXiv:2612.33891</a> &middot; <a href="https://github.com/farzanasupti/skin-disease-classification">code</a></p>
   <p>A public five-class skin-condition dataset has 9,548 images. When I checked them, I found they come from just 341 photographs, each saved with 27 augmented copies (crops, padding, colour shifts and flips). A normal image-level split therefore puts a copy of almost every test photo into training.</p>
   <p>I grouped the copies using flip- and rotation-invariant hashing plus filename matching, then re-ran eight models with grouped five-fold cross-validation, scoring only on original photographs. That made 40 runs, and one tested pipeline produces every table and figure.</p>
   <figure>
